@@ -1,8 +1,10 @@
-## Hi, I'm Austin
+## Hi, I’m Austin!
 
-I'm a CS MS student at UC Irvine focusing on making ML systems faster and more efficient.
+I’m a CS master’s student at UC Irvine. I like making ML systems faster and more efficient, and sharing what I learn along the way.
 
-- I'm a major open-source contributor to [LikedIn/Liger-Kernel](https://github.com/linkedin/Liger-Kernel), where I help build highly efficient Triton kernels for LLM training.
-- I co-host a weekly GPU kernel study group alongside @[tcc](https://github.com/Tcc0403) for Taiwan's largest open-source community [Apache Local Community Taipei](https://cwiki.apache.org/confluence/display/COMDEV/ALC+Taipei) (also known as "opensource4you").
-- I'm also documenting my learnings, feel free to follow along in my [notes repo](https://github.com/austin362667/mlsys-learning-notes
-)!
+- **Up next:** I’m joining NVIDIA as a Deep Learning Architect focused on LLM inference benchmarking.
+- **Previously:** I interned at Apple, where I worked on RL infrastructure and Apple Intelligence.
+- **Open source:** I was a major contributor to [Liger Kernel](https://github.com/linkedin/Liger-Kernel), where I helped build efficient Triton kernels for LLM pretraining and post-training.
+- **Community:** I co-host a weekly GPU kernel study group with [tcc](https://github.com/Tcc0403) through [Apache Local Community Taipei](https://cwiki.apache.org/confluence/display/COMDEV/ALC+Taipei), also known as `opensource4you`.
+
+Curious what I’m learning lately? Feel free to follow along in my [ML systems notes](https://github.com/austin362667/mlsys-learning-notes).
